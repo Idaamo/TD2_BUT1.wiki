@@ -3,8 +3,10 @@
 
 *Dés les années 60 : ARPANET (explication + lien site le-vpn.com)
 
-
+(tcp/ip)
 *Cependant, ce n'est qu'en 1996 qu'un ingénieur de [https://fr.wikipedia.org/wiki/Microsoft Microsoft] (lien wiki,  16h04 16/10/2026) , Gurdeep Singh-Pall avec son protocole pptp (point to point tunneling protocol)(lien vpnmonami) Ce protocole permet de créer un tunnel sécurisé entre deux points sur Internet, rendant ainsi les communications privées et protégées.besoin de permettre à leurs employés de travailler à distance La création du PPTP a simplement rendu cette technologie accessible et largement adoptable au sein des entreprises.
 D’autres protocoles plus solides ont commencé à apparaître comme L2TP, IPsec et OpenVPN (encore utilisé de nos jours) et plus récement WireGuard® offrant des niveaux de sécurité et de performance supérieurs
 
 Internet a commencé à grossir et à se démocratiser. De fait, de plus en plus de particuliers ont commencé à être équipés. Pendant la première période des années 2000, les premiers fournisseurs de services VPN ont commencé à émerger. https://www.vpnmonami.com/qui-a-invente-les-vpn/
+
+site utile : https://hide.me/fr/blog/une-breve-histoire-des-vpn/
