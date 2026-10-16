@@ -1,0 +1,33 @@
+''With a VPN, it's kind of like you putting your letter to the Pirate Bay in a different envelope and sending it to your friend Nord. Nord will then open up the outer envelope, take the real letter, and send it on. The reply from The Pirate Bay goes back to Nord. Nord then puts that response letter in another envelope and forwards it back to you, where you open both envelopes. Your mailman sees a lot of letters from Nord, but not from the Pirate Bay.''
+[https://www.reddit.com/r/explainlikeimfive/comments/1831p22/eli5_how_do_vpns_work/ Xelopheris r/explainlikeimfive Reddit]
+
+''Avec un VPN, c'est comme si tu envoyais une lettre pour "The Pirate Bay" dans une enveloppe differente a ton ami Nord. Nord vas ouvrir l'enveloppe exterieure, prendre la vraie lettre, et l'envoyer à "The Pirate Bay". la réponse de "The Pirate Bay" reviens a Nord. Nord va donc mettre la lettre dans une autre enveloppe et te l'envoyer, ou tu ouvre les 2 enveloppes. Ton postier vois beaucoup de lettres de Nord mais aucune de "The Pirate Bay".''
+[https://www.reddit.com/r/explainlikeimfive/comments/1831p22/eli5_how_do_vpns_work/ Xelopheris r/explainlikeimfive Reddit]
+
+
+Un VPN fait passer vos données de manière securisées par un serveur avant de les envoyer aux sites webs.
+Le fonctionnement d'un VPN repose sur un protocole en 6 étapes : 
+
+-Les clés : lors de la première connexion entre le serveur et le pc de l'utilisateur ils s'echange les clés nessessaires au dechiffrement des paquets.
+
+-Le chiffrage : avant que les données quittent votre PC les données sont chiffrés en cyphertext. (Texte imcomprehensible par un humain et indechiffrable sans la clé appropriée.)
+
+-L'encapsulation : le paquet de données est enpaqueter dans un autre paquet qui servira de protection exterieure pour rendre l'analise plus complexe et difficile.
+
+-Le tunnel : les paquets voyages jusqu'au serveur VPN dans un ''"tunnel"'' securisé proteger des interception ou des contrôles.
+
+-Masquage d'adresse IP : le serveu reçois les paquets et les décryptes puis envois les données au site sur l'internet normal les faisant apparaitre comme etant en provenance du serveur VPN.
+
+-Voyage retour : Quand le serveur reçois la réponse du site web il execute le processus dans l'autre sens. Chiffrement, encapsulation, tunnel.
+
+
+''All a VPN is doing is wrapping your network in a way that's it gets sent via the VPN provider.
+[...] the end goal is to keep your ISP from spying on you, and perharps to route your traffic to make it appear to be coming from a different country [...].''
+[https://www.reddit.com/r/explainlikeimfive/comments/1831p22/eli5_how_do_vpns_work/ Xelopheris r/explainlikeimfive Reddit]
+
+''Tous ce que fais un VPN c'est envelopper ton traffic internet de manière a l'envoyer via un fournisseur VPN [...] le but final etant d'empecher votre ISP de vous espionner, et peut-etre aussi de le faire apparaitre comme venant d'un autre pays.''
+[https://www.reddit.com/r/explainlikeimfive/comments/1831p22/eli5_how_do_vpns_work/ Xelopheris r/explainlikeimfive Reddit]
+
+
+
+Sources : Norton, NordVPN, Reddit.
