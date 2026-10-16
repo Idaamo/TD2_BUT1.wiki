@@ -1,7 +1,5 @@
-----
 === [[Définition du VPN]] ===
 ----
 === [[Intérêt du VPN]] ===
 ----
 === [[Histoire du VPN]] ===
-----
