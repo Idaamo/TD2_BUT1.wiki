@@ -21,4 +21,5 @@ Le VPN peut être de type point à point, utilisé entre un client et un concent
 
 La connexion entre les ordinateurs est gérée de façon transparente par un logiciel de VPN, créant un tunnel*** entre eux. 
 
-<nowiki>***</nowiki>''Un tunnel est une encapsulation de données d'un protocole réseau dans un autre, situé dans la même couche du modèle en couches, ou dans une couche de niveau supérieur. (Wikipédia, 16/10/2026 à 15h12, [https://fr.wikipedia.org/wiki/Tunnel_(r%C3%A9seau_informatique) Lien direct])
+<nowiki>***</nowiki>''Un tunnel est une encapsulation de données d'un protocole réseau dans un autre, situé dans la même couche du modèle en couches, ou dans une couche de niveau supérieur. 
+(Wikipédia, 16/10/2026 à 15h12, [https://fr.wikipedia.org/wiki/Tunnel_(r%C3%A9seau_informatique) Lien direct])
