@@ -1,0 +1,19 @@
+== Intérêt du VPN ==
+
+Un VPN permet d'accéder à des ordinateurs distants comme si l'on était connecté au réseau local. Il permet d'avoir accès au réseau interne (réseau d'entreprise par exemple), ou de créer un réseau de pairs.
+(Wikipédia, 16/10/2026 à 15h19. [https://fr.wikipedia.org/wiki/R%C3%A9seau_priv%C3%A9_virtuel Lien direct])
+
+==== Fonctionnement ====
+
+Un VPN dispose généralement aussi d'une "passerelle" permettant d'accédér à l'internet, ce qui permet de changer l'adresse IP source publique de ses connexions. Cela rend donc plus difficile l'identification et la localisation approximative de l'ordinateur émetteur par le fournisseur de service. Cependant l'infrastructure du VPN (généralement un serveur) dispose des informations permettant d'identifier l'utilisateur: par exemple, les sociétés proposant des VPN gratuits ou payants pouvant récolter les données de navigation de leurs clients, ce qui relativise l'apparent anonymat de ces services. Cela permet aussi de contourner les restrictions géographiques de certains services proposés sur Internet. (Wikipédia, 16/10/2026 à 15h50, [https://fr.wikipedia.org/wiki/R%C3%A9seau_priv%C3%A9_virtuel Lien direct])
+
+==== Anonymat ====
+
+La mise en cause d'un supposé rançonneur sur Internet montre que les VPN ne permettent pas d'anonymiser une connexion sous le système d'exploitation Windows du fait de son identifiant unique GDID, même en utilisant un service comme Ngrok*. (Wikipédia, 16/10/2026 à 15h55, [https://fr.wikipedia.org/wiki/R%C3%A9seau_priv%C3%A9_virtuel Lien direct])
+
+<nowiki>*</nowiki> Ngrok est un outil permettant de créer un tunnel sécurisé TCP ou HTTP. (CACHEM, 16/10/2026, [https://cachem.fr/ngrok-tunnel-applications-locales/ Lien direct])
+
+==== Restrictions ====
+
+L'utilisation de VPN n'est généralement pas légalement restreinte mis à part en Chine. Jusqu'à mi-2017, le gouvernement semblait tolérer le fait que de nombreux chercheurs chinois accédaient à des études scientifiques publiées en ligne à l'étranger, alors que même certains sites permettant de les consulter, comme Google Scholar, étaient bloqués en Chine par la censure d'Internet. De nombreux autres étaient classés parmi cette liste comme Google Docs et Dropbox.
+En septembre 2017, il semble que la Chine ait décidé d'encore resserrer l'accès des Chinois à Internet en accroissant la répression pour ceux qui utilisent des VPN ([[Définition du VPN]]), donc non contrôlés par le gouvernement. La communauté scientifique internationale (relayée par la revue Science) craint que cette mesure puisse "sérieusement éroder la capacité des scientifiques chinois à rester en contact avec des pairs à l'étranger". (Wikipédia, 16/10/2026 à 16h05, [https://fr.wikipedia.org/wiki/R%C3%A9seau_priv%C3%A9_virtuel Lien direct])
