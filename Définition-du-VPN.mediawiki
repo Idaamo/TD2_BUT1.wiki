@@ -1,0 +1,3 @@
+== Définition du VPN ==
+
+Le VPN (Virtual Private Network) est une forme abrégée de RVP (Réseau Virtuel Privé) ou RPV (Réseau Privé Virtuel). C'est un système permettant de créer un lien direct entre des ordinateurs distants connectés à des réseaux locaux (LAN) différents qui isole leurs échanges du reste du trafic se déroulant sur des réseaux de télécommunication publics.
