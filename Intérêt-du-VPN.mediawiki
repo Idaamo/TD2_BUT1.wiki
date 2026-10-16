@@ -1,3 +1,4 @@
+__NOTOC__
 == Intérêt du VPN ==
 
 Un VPN permet d'accéder à des ordinateurs distants comme si l'on était connecté au réseau local. Il permet d'avoir accès au réseau interne (réseau d'entreprise par exemple), ou de créer un réseau de pairs.
