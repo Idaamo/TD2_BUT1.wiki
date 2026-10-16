@@ -1,3 +1,25 @@
 == Définition du VPN ==
 
-Le VPN (Virtual Private Network) est une forme abrégée de RVP (Réseau Virtuel Privé) ou RPV (Réseau Privé Virtuel). C'est un système permettant de créer un lien direct entre des ordinateurs distants connectés à des réseaux locaux (LAN) différents qui isole leurs échanges du reste du trafic se déroulant sur des réseaux de télécommunication publics.
+Le VPN (Virtual Private Network) est une forme abrégée de RVP (Réseau Virtuel Privé) ou RPV (Réseau Privé Virtuel). C'est un système permettant de créer un lien direct entre des ordinateurs distants connectés à des réseaux locaux (LAN) différents qui isole leurs échanges du reste du trafic se déroulant sur des réseaux de télécommunication publics. (Wikipédia, 16/10/2026 à 14h28. [https://fr.wikipedia.org/wiki/R%C3%A9seau_priv%C3%A9_virtuel Lien direct])
+
+==== Principe d'un VPN simple ====
+
+Pour un VPN simple, le principale est de connecter une machine A à une machine B. La machine A sera connecté à un serveur VPN muni d'un pare-feu, relié directement à internet. De l'autre côté, le même système est présent. Le principe est simple: la machine A a un lien vers le serveur A, la machine B vers le serveur B, le pare-feu filtre les entrées et sorties d'internet.
+
+<img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/a4b8a370-d5a4-4d52-a248-43ee6e4fc479" />
+
+(Wikipédia, 16/10/2026 à 14h33. [https://fr.wikipedia.org/wiki/R%C3%A9seau_priv%C3%A9_virtuel Lien direct])
+
+==== Types de VPN ====
+
+Le VPN peut être de type point à point, utilisé entre un client et un concentrateur*. Ou alors, un VPN peut exister sous la forme d'un réseau privé virtuel hermétique et distribué sur un nuage MPLS**.
+
+<nowiki>*</nowiki>''Un concentrateur sert de connecteur et de gestionnaire pour plusieurs VPN au sein d'un réseau d'entreprise.'' (Paloalto, [https://www.paloaltonetworks.fr/cyberpedia/what-is-a-vpn-concentrator#how Lien direct])
+
+<nowiki>**</nowiki>''Un nuage MPLS (Multiprotocol Label Switching) est un mécanisme de transport de données basé sur la commutation de labels ("étiquettes"), qui sont insérés entre la couche de liaison de données et la couche réseau.'' (Wikipédia, 16/10/206 à 15h05, [https://fr.wikipedia.org/wiki/Multiprotocol_Label_Switching Lien direct]
+
+==== VPN client ou concentrateur ====
+
+La connexion entre les ordinateurs est gérée de façon transparente par un logiciel de VPN, créant un tunnel*** entre eux. 
+
+<nowiki>***</nowiki>''Un tunnel est une encapsulation de données d'un protocole réseau dans un autre, situé dans la même couche du modèle en couches, ou dans une couche de niveau supérieur. (Wikipédia, 16/10/2026 à 15h12, [https://fr.wikipedia.org/wiki/Tunnel_(r%C3%A9seau_informatique) Lien direct])
