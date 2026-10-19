@@ -6,3 +6,10 @@ __NOTOC__
 === [[Intérêt du VPN]] ===
 ----
 === [[Histoire du VPN]] ===
+----
+=== [[Fonctionnement d'un VPN]] ===
+----
+=== [[Fonctionnement du chiffrement]] ===
+----
+=== [[Les meilleures VPN à opter en 2026]] ===
+----
