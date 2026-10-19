@@ -1,1 +1,11 @@
-''Aujourd'hui, à notre époque la technologie et l'informatique est toujours repoussées dans ses limites par l'Homme, ainsi les menaces ne cessent de se renouvelés et les VPN aussi, il est évidemment important et normal de chercher la sécurité maximale lorsque l'on navigue sur Internet''
+''Aujourd'hui, à notre époque la technologie et l'informatique est toujours repoussées dans ses limites par l'Homme, ainsi les menaces ne cessent de se renouvelés et les VPN aussi, il est évidemment important et normal de chercher la sécurité maximale lorsque l'on navigue sur Internet.''
+
+=== Ce qu'un VPN doit proposer pour être efficace ===
+
+Pour garantir à ses clients une efficacité optimale, un bon VPN doit avoir : 
+*Une politique stricte qui certifie n'enregistrer aucune donnée de ces utilisateurs;
+*Des serveurs rapides;
+*Des protocoles de connexion sécurisés;
+[https://surfshark.com/fr/blog/vpn-protocols?srsltid=AU7gw4Vp4h5-eF99aAGxTNpHdy1mHC-B3Y89CNIWglqbuXJ7NWV4iy9e Voir lien surfshark expliquant plus en détails les protocoles modernes] 
+
+[https://www.latribune.fr/article/l-instant-selection/25038054315644/comparatif-quel-est-le-meilleur-vpn-en-2026-notre-top-5 Voir également la tribune] ou d'autres sites pour choisir le meilleur VPN possible au cas par cas.
