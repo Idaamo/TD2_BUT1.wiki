@@ -5,3 +5,5 @@ Le VPN est un outil permettant de créer un lien direct entre des ordinateurs di
 * [[Définition du VPN]]
 * [[Intérêt du VPN]]
 * [[Histoire du VPN]]
+* [[Fonctionnement d'un VPN]]
+* [[Fonctionnement du chiffrement]]
